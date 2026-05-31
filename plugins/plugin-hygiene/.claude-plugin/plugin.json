@@ -1,0 +1,22 @@
+{
+  "name": "plugin-hygiene",
+  "version": "0.1.0",
+  "description": "Audit installed Claude Code plugins by real token cost and remove them cleanly — including the hooks and statusLine that `claude plugin uninstall` leaves behind.",
+  "author": {
+    "name": "Lucas Thom",
+    "url": "https://github.com/thxmxx"
+  },
+  "homepage": "https://github.com/thxmxx/plugin-hygiene",
+  "repository": "https://github.com/thxmxx/plugin-hygiene",
+  "license": "MIT",
+  "keywords": [
+    "plugins",
+    "token",
+    "context",
+    "audit",
+    "cleanup",
+    "hooks",
+    "cost",
+    "settings"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "plugin-hygiene",
+  "description": "Keep your Claude Code context lean: audit plugins by token cost and remove them cleanly.",
+  "owner": {
+    "name": "Lucas Thom",
+    "url": "https://github.com/thxmxx"
+  },
+  "plugins": [
+    {
+      "name": "plugin-hygiene",
+      "description": "Audit installed Claude Code plugins by real token cost and remove them cleanly — including the hooks and statusLine that `claude plugin uninstall` leaves behind.",
+      "author": {
+        "name": "Lucas Thom",
+        "url": "https://github.com/thxmxx"
+      },
+      "category": "productivity",
+      "source": "./plugins/plugin-hygiene",
+      "homepage": "https://github.com/thxmxx/plugin-hygiene"
+    }
+  ]
+}
